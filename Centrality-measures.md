@@ -1,5 +1,3 @@
-# Centrality
-
 Algorithms for computing centrality of nodes in graphs in *Overtime*.
 
 ## Degree
