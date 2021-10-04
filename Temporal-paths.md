@@ -1,6 +1,3 @@
-
-# Temporal paths
-
 Various functions for calculating optimal path trees.
 
 ## Fastest path durations
